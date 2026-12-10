@@ -127,6 +127,13 @@ figure { margin: 0; }
 figure img { border-radius: 16px; box-shadow: var(--shadow); }
 figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
 
+.pubs { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.pubs li { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.pubs .fecha { color: var(--accent); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.pubs a { display: block; margin: 4px 0 6px; color: var(--text); font-weight: 650; font-size: 17px; line-height: 1.35; text-decoration: none; }
+.pubs a:hover { color: var(--accent); }
+.pubs p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.5; }
+.sub-h { margin: 34px 0 14px; font-size: 20px; color: var(--brand); }
 .cta { background: var(--cta-bg); color: var(--cta-ink); border-radius: 22px; padding: 36px 32px; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center; justify-content: space-between; }
 .cta h2 { color: inherit; margin-bottom: 8px; }
 .cta p { margin: 0; max-width: 36em; opacity: .9; }
@@ -158,6 +165,7 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#lo-que-hago">Lo que hago</a>
       <a href="#fonact">FONACT</a>
+      <a href="#publicaciones">Publicaciones</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </div>
@@ -235,6 +243,32 @@ figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
         <img src="fonact-2026.jpg" width="1200" height="800" loading="lazy" alt="Sergio Moradel explica un simulador del inyector de contraste frente a estudiantes y técnicos en FONACT 2026">
         <figcaption>Explicando un simulador del inyector de contraste en FONACT 2026.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section id="publicaciones" class="seccion">
+    <div class="wrap">
+      <h2>Publicaciones</h2>
+      <div class="texto"><p>Lo que comparto en LinkedIn: guías prácticas con el porqué de cada paso y casos reales de capacitación.</p></div>
+      <h3 class="sub-h">Guías prácticas</h3>
+      <ul class="pubs" id="lista-guias">
+        <li><span class="fecha">17 nov 2026 · Tomografía</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528449574395498497/" rel="noopener" target="_blank">Esa raya no siempre es culpa del tomógrafo</a><p>Los 5 artefactos más comunes en TC, por qué aparecen y cómo reducirlos.</p></li>
+        <li><span class="fecha">23 nov 2026 · PACS</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530623927665041408/" rel="noopener" target="_blank">«El estudio no llegó al PACS»</a><p>5 cosas que revisar antes de llamar a soporte, en orden.</p></li>
+        <li><span class="fecha">29 nov 2026 · Fluoroscopía</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532798041557217281/" rel="noopener" target="_blank">La dosis del personal en el arco en C</a><p>Tres hábitos en quirófano para bajar la radiación dispersa.</p></li>
+        <li><span class="fecha">2 dic 2026 · Densitometría</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7533885292148080641/" rel="noopener" target="_blank">¿T-score o Z-score?</a><p>Qué valor usar en cada paciente, según la ISCD.</p></li>
+        <li><span class="fecha">5 dic 2026 · Rayos X portátil</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534972666600968192/" rel="noopener" target="_blank">Al doble de distancia, la cuarta parte de la dosis</a><p>Radioprotección con portátiles DRGEM TOPAZ en tres hospitales.</p></li>
+        <li><span class="fecha">8 dic 2026 · Rayos X</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7536059618469253121/" rel="noopener" target="_blank">¿Por qué el tórax PA lleva kV alto?</a><p>El porqué de cada parámetro, según la guía europea.</p></li>
+        <li><span class="fecha">11 nov 2026 · Densitometría</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526275292399603712/" rel="noopener" target="_blank">4 errores de posición que cambian el T-score</a><p>Cadera y columna en DXA: lo que reviso en cada estudio.</p></li>
+      </ul>
+      <h3 class="sub-h">Capacitaciones y casos reales</h3>
+      <ul class="pubs" id="lista-casos">
+        <li><span class="fecha">14 nov 2026 · Mamografía</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527362217726386177/" rel="noopener" target="_blank">Tomosíntesis y mamografía espectral en el IHSS</a><p>Por qué cambian lo que se ve en mamas densas.</p></li>
+        <li><span class="fecha">6 nov 2026 · Tomografía</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524463187195355137/" rel="noopener" target="_blank">TC Neusoft de 32 cortes en el Hospital Clínica Letona</a><p>Cinco días de capacitación: MIP, reconstrucción 3D y endoscopia virtual.</p></li>
+        <li><span class="fecha">3 nov 2026 · Arco en C</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523376188216582144/" rel="noopener" target="_blank">El primer arco en C Genoray BELLIGER ACE de Honduras</a><p>Capacitación en el quirófano de la Policlínica Hondureña.</p></li>
+        <li><span class="fecha">8 nov 2026 · Día de la Radiología</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7525187890792894464/" rel="noopener" target="_blank">Detrás de cada imagen hay un equipo</a><p>Técnicos, radiólogos e ingenieros biomédicos.</p></li>
+        <li><span class="fecha">31 oct 2026 · FONACT</span><a href="https://www.linkedin.com/feed/update/urn:li:activity:7522288830276784129/" rel="noopener" target="_blank">De la sala de emergencia a capacitar técnicos</a><p>Por qué cambié la sala por la capacitación.</p></li>
+      </ul>
+      <p style="margin-top:18px"><a href="https://www.linkedin.com/in/sergio-moradel-b09364213/recent-activity/all/" rel="noopener" target="_blank">Ver todas mis publicaciones en LinkedIn →</a></p>
     </div>
   </section>
 
