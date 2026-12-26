@@ -1,0 +1,75 @@
+/* Lo común de las tres páginas: colores, barra, botones, redes y pie. */
+:root {
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --text: #17202e;
+  --muted: #556072;
+  --line: #dfe5ed;
+  --brand: #12305a;
+  --accent: #0b7f95;
+  --accent-ink: #ffffff;
+  --chip: #e6f2f5;
+  --chip-ink: #0b5f70;
+  --noche: #0a1b2e;
+  --noche-2: #12283f;
+  --noche-texto: #eef3f9;
+  --noche-suave: #b1bfd0;
+  --menta: #55d6c8;
+  --shadow: 0 18px 40px rgba(18, 48, 90, .16);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d141f;
+    --surface: #141e2c;
+    --text: #e8edf4;
+    --muted: #a3afc0;
+    --line: #243247;
+    --brand: #a9cdfa;
+    --accent: #3cc1d6;
+    --accent-ink: #062029;
+    --chip: #15303a;
+    --chip-ink: #9fe3ee;
+    --noche: #081422;
+    --noche-2: #12243a;
+    --shadow: 0 18px 40px rgba(0, 0, 0, .45);
+  }
+}
+.ico { width: 1.15em; height: 1.15em; flex: none; fill: currentColor; }
+.ico-linea { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.iconos { position: absolute; width: 0; height: 0; overflow: hidden; }
+
+/* Barra: en el teléfono la primera fila se va al bajar y el menú se queda. */
+.barra { position: sticky; top: -53px; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.4; }
+.barra-in { max-width: 1060px; margin: 0 auto; padding: 0 16px; display: grid; grid-template-columns: 1fr auto; align-items: center; }
+.marca { color: var(--brand); font-weight: 700; font-size: 17px; letter-spacing: -.01em; text-decoration: none; line-height: 53px; }
+.barra-redes { display: flex; margin-right: -10px; }
+.barra-redes a { display: grid; place-items: center; width: 44px; height: 44px; color: var(--text); font-size: 19px; }
+.menu { grid-column: 1 / -1; display: flex; gap: 2px; margin: 0 -16px; padding: 0 6px; overflow-x: auto; scrollbar-width: none; }
+.menu::-webkit-scrollbar { display: none; }
+.menu a { padding: 0 10px; line-height: 44px; white-space: nowrap; color: var(--text); font-weight: 600; font-size: 15px; text-decoration: none; }
+.menu a:hover, .barra-redes a:hover { color: var(--accent); }
+@media (min-width: 900px) {
+  .barra { top: 0; }
+  .barra-in { grid-template-columns: auto 1fr auto; padding: 0 20px; min-height: 62px; }
+  .menu { grid-column: auto; order: 2; justify-content: flex-end; margin: 0 14px 0 0; padding: 0; }
+  .barra-redes { order: 3; }
+}
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 22px; border: 1.5px solid transparent; border-radius: 999px; font: inherit; font-weight: 600; font-size: 16px; line-height: 1.2; text-decoration: none; cursor: pointer; }
+.btn-principal { background: var(--accent); color: var(--accent-ink); }
+.btn-principal:hover { filter: brightness(1.08); }
+.btn-secundario { background: var(--surface); border-color: var(--line); color: var(--text); }
+.btn-secundario:hover { border-color: var(--accent); }
+.btn-claro { background: #fff; color: #0a1b2e; }
+.btn-claro:hover { background: #e3f6f3; }
+
+.redes { display: flex; flex-wrap: wrap; gap: 0 20px; margin: 0; padding: 0; list-style: none; }
+.redes a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--text); font-size: 15px; font-weight: 600; text-decoration: none; }
+.redes a:hover { color: var(--accent); }
+
+.cierre { border-top: 1px solid var(--line); padding: 22px 0 34px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.cierre-in { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+.cierre p { margin: 10px 0 0; }
+@media (min-width: 900px) { .cierre-in { padding: 0 20px; } }
+
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
